@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>InventoManage Login</title>
+</head>
+<body style="margin: 0; font-family: Arial, sans-serif; background-color: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh;">
+
+    <!-- Container -->
+    <div style="display: flex; width: 900px; max-width: 100%; background-color: #f0f2f5;">
+
+        <!-- Left Section -->
+        <div style="flex: 1; padding: 50px;">
+            <h1 style="color: #1877f2; font-size: 50px; margin-bottom: 20px;">InventoManage</h1>
+            <p style="font-size: 24px; line-height: 1.4; color: #1c1e21;">
+                YOUR OWN WEB APP INVENTORY MANAGER
+            </p>
+        </div>
+
+        <!-- Right Section (Login Box) -->
+        <div style="flex: 1; display: flex; justify-content: center; align-items: center;">
+            <div style="background-color: white; padding: 40px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.2); width: 100%; max-width: 350px;">
+
+                <form method="POST">
+                    <input type="text" name="username" placeholder="USERNAME" required
+                        style="width: 100%; padding: 12px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 6px; font-size: 16px;">
+                    
+                    <input type="password" name="password" placeholder="Password" required
+                        style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 6px; font-size: 16px;">
+
+                    <button type="submit"
+                        style="width: 100%; background-color: #1877f2; color: white; padding: 12px; font-size: 18px; border: none; border-radius: 6px; cursor: pointer;">
+                        Log In
+                    </button>
+
+                    <div style="text-align: center; margin: 15px 0;">
+                        <a href="/forgot-password" style="color: #1877f2; text-decoration: none; font-size: 14px;">Forgotten password?</a>
+                    </div>
+
+                    <hr style="border: 0.5px solid #ddd; margin: 20px 0;">
+
+                    <div style="text-align: center;">
+                        <a href="/signup" 
+                           style="background-color: #42b72a; color: white; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: bold;">
+                           Create New Account
+                        </a>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InventoryPro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Poppins', sans-serif; background: #0f172a; color: #e5e7eb; }
+
+    /* NAVBAR */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 60px;
+      background: rgba(15,23,42,0.9);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(8px);
+    }
+    nav .logo {
+      font-size: 22px;
+      font-weight: 700;
+      color: #38bdf8;
+    }
+    nav ul { list-style: none; display: flex; gap: 30px; }
+    nav ul li a {
+      text-decoration: none;
+      color: #e5e7eb;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover { color: #38bdf8; }
+    .nav-btn {
+      padding: 10px 20px;
+      background: linear-gradient(135deg,#38bdf8,#2563eb);
+      border-radius: 30px;
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 90vh;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      align-items: center;
+      padding: 80px 60px;
+      gap: 40px;
+    }
+    .hero-text h1 {
+      font-size: 48px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      animation: slideUp 1s ease;
+    }
+    .hero-text p {
+      font-size: 18px;
+      color: #cbd5f5;
+      margin-bottom: 30px;
+      animation: fadeIn 1.5s ease;
+    }
+    .hero-buttons a {
+      margin-right: 15px;
+      padding: 14px 26px;
+      border-radius: 30px;
+      font-weight: 500;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg,#38bdf8,#2563eb);
+      color: white;
+    }
+    .btn-secondary {
+      border: 2px solid #38bdf8;
+      color: #38bdf8;
+    }
+
+    .hero-image {
+      animation: float 4s ease-in-out infinite;
+      height: 400px;
+    }
+    .hero-image img {
+      width: 100%;
+      max-width: 480px;
+    }
+
+    /* FEATURES */
+    .features {
+      background: #020617;
+      padding: 80px 60px;
+      text-align: center;
+    }
+    .features h2 { font-size: 36px; margin-bottom: 40px; }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 30px;
+    }
+    .feature {
+      background: #0f172a;
+      padding: 30px;
+      border-radius: 18px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .feature:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(56,189,248,0.15);
+    }
+    .feature h3 { margin-bottom: 12px; color: #38bdf8; }
+    .feature p { color: #cbd5f5; font-size: 15px; }
+
+    /* CONTACT */
+    .contact {
+      padding: 80px 60px;
+      text-align: center;
+    }
+    .contact h2 { font-size: 34px; margin-bottom: 20px; }
+    .contact p { color: #cbd5f5; margin-bottom: 30px; }
+
+    /* FOOTER */
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 25px;
+      color: #94a3b8;
+      font-size: 14px;
+    }
+
+    /* ANIMATIONS */
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+      100% { transform: translateY(0); }
+    }
+
+    @media(max-width:900px){
+      .hero{ grid-template-columns: 1fr; text-align:center; }
+      nav{ padding:18px 30px; }
+    }
+  </style>
+
+</head>
+<body>
+
+<nav>
+  <div class="logo">InventoryPro</div>
+  <ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="/login">Login</a></li>
+  </ul>
+  <!-- Get Started → Signup -->
+  <a href="/signup" class="nav-btn">Get Started</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Smart Inventory<br>Management Made Easy</h1>
+    <p>Track, update, and manage your inventory securely with a modern web-based system built for speed and simplicity.</p>
+    <div class="hero-buttons">
+      <!-- Start Free → Signup -->
+      <a href="/signup" class="btn-primary">Start Free</a>
+      <a href="#features" class="btn-secondary">Learn More</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="https://plus.unsplash.com/premium_photo-1681426710520-7c56c9f563d2?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW52ZW50b3J5fGVufDB8fDB8fHww" alt="inventory">
+  </div>
+</section>
+
+<section id="features" class="features">
+  <h2>Why Choose InventoryPro?</h2>
+  <div class="feature-grid">
+    <div class="feature">
+      <h3>Secure Login</h3>
+      <p>Each user has a private dashboard with protected data.</p>
+    </div>
+    <div class="feature">
+      <h3>Fast Updates</h3>
+      <p>Add, edit, delete, and search items instantly.</p>
+    </div>
+    <div class="feature">
+      <h3>Clean UI</h3>
+      <p>Modern design with animations and smooth interactions.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>Have questions or want a custom solution?</p>
+  <a href="mailto:support@inventorypro.com" class="btn-primary">Contact Support</a>
+</section>
+
+<footer>
+  © 2025 InventoryPro · Built with Flask
+</footer>
+
+</body>
+</html>

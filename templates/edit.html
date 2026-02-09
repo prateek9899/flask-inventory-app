@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Item</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container fade-in" style="max-width:400px; margin:auto; margin-top:80px;">
+    <h2>Edit Inventory Item</h2>
+
+    <form method="POST" action="/update/{{ item.id }}">
+
+        <!-- ITEM NAME (DISPLAY ONLY) -->
+        <p style="margin-bottom:10px; font-weight:bold;">
+            Item: {{ item.name }}
+        </p>
+
+        <!-- QUANTITY -->
+        <input
+            type="number"
+            name="quantity"
+            value="{{ item.quantity }}"
+            required
+            min="0"
+            style="width:100%; padding:10px; margin-bottom:15px;"
+        >
+
+        <button type="submit" class="edit-btn" style="width:100%;">
+            Save Changes
+        </button>
+    </form>
+
+    <div style="margin-top:15px; text-align:center;">
+        <a href="/dashboard">← Back to Dashboard</a>
+    </div>
+</div>
+
+</body>
+</html>
